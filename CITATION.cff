@@ -19,7 +19,7 @@ identifiers:
   - type: url
     value: "https://github.com/marcoruizrueda/autocause"
   - type: url
-    value: "https://arxiv.org/abs/2608.00198"
+    value: "https://doi.org/10.1016/j.envsoft.2026.107283"
 repository-code: "https://github.com/marcoruizrueda/autocause"
 license: "AGPL-3.0-or-later"
 version: "0.2.2"
@@ -31,7 +31,7 @@ keywords:
   - "Python"
 preferred-citation:
   type: article
-  title: "AutoCause: A Python framework that automates expert decisions in environmental time-series causal discovery"
+  title: "AutoCause: A Python framework that automates expert decisions in environmental time series causal discovery"
   authors:
     - family-names: Ruiz
       given-names: Marco
@@ -41,5 +41,10 @@ preferred-citation:
       given-names: David R.
     - family-names: Ventura
       given-names: Rodrigo
-  journal: "arXiv preprint arXiv:2608.00198"
-  year: 2026
+  journal: "Environmental Modelling & Software"
+  volume: 209
+  start: "107283"
+  year: 2027
+  issn: "1364-8152"
+  doi: "10.1016/j.envsoft.2026.107283"
+  url: "https://www.sciencedirect.com/science/article/pii/S1364815226004305"

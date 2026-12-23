@@ -5,10 +5,10 @@
 [![Python 3.13](https://img.shields.io/badge/python-3.13-blue.svg)](https://www.python.org/downloads/)
 [![License: AGPL-3.0-or-later](https://img.shields.io/badge/License-AGPL--3.0--or--later-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![Tests](https://img.shields.io/badge/tests-70%20collected-brightgreen.svg)](tests/)
-[![Paper](https://img.shields.io/badge/paper-arxiv-red.svg)](https://arxiv.org/abs/2608.00198)
+[![Paper](https://img.shields.io/badge/paper-Environmental%20Modelling%20%26%20Software-red.svg)](https://doi.org/10.1016/j.envsoft.2026.107283)
 
 <p align="center">
-  <a href="https://arxiv.org/abs/2608.00198">📄 Paper (arXiv:2608.00198)</a>
+  <a href="https://doi.org/10.1016/j.envsoft.2026.107283">📄 Paper (Environmental Modelling &amp; Software, 209, 107283)</a>
 </p>
 
 <img src="https://raw.githubusercontent.com/marcoruizrueda/autocause/main/docs/figures/graphical_abstract.png" alt="AutoCause graphical abstract" width="90%">
@@ -187,14 +187,19 @@ All experiment scripts, configurations, and reproduction instructions are in
 ## Citation
 
 ```
-@article{ruiz2026autocause,
-  title={AutoCause: A Python framework that automates expert decisions in environmental time-series causal discovery},
+@article{ruiz2027autocause,
+  title={AutoCause: A Python framework that automates expert decisions in environmental time series causal discovery},
   author={Ruiz, Marco and Arana-Catania, Miguel and Ardila, David R and Ventura, Rodrigo},
-  journal={arXiv preprint arXiv:2608.00198},
-  year={2026}
+  journal={Environmental Modelling \& Software},
+  volume={209},
+  pages={107283},
+  year={2027},
+  issn={1364-8152},
+  doi={10.1016/j.envsoft.2026.107283},
+  url={https://www.sciencedirect.com/science/article/pii/S1364815226004305}
 }
 # APA:
-Ruiz, M., Arana-Catania, M., Ardila, D. R., & Ventura, R. (2026). AutoCause: A Python framework that automates expert decisions in environmental time-series causal discovery. arXiv preprint arXiv:2608.00198.
+Ruiz, M., Arana-Catania, M., Ardila, D. R., & Ventura, R. (2027). AutoCause: A Python framework that automates expert decisions in environmental time series causal discovery. Environmental Modelling & Software, 209, 107283. https://doi.org/10.1016/j.envsoft.2026.107283
 ```
 ## License
 
