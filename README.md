@@ -194,15 +194,15 @@ BibTeX:
 
 ```bibtex
 @article{ruiz2027autocause,
-  title={AutoCause: A Python framework that automates expert decisions in environmental time series causal discovery},
-  author={Ruiz, Marco and Arana-Catania, Miguel and Ardila, David R and Ventura, Rodrigo},
-  journal={Environmental Modelling \& Software},
-  volume={209},
-  pages={107283},
-  year={2027},
-  issn={1364-8152},
-  doi={10.1016/j.envsoft.2026.107283},
-  url={https://www.sciencedirect.com/science/article/pii/S1364815226004305}
+  author  = {Ruiz, Marco and Arana-Catania, Miguel and Ardila, David R. and Ventura, Rodrigo},
+  title   = {{AutoCause}: A {Python} framework that automates expert decisions in environmental time series causal discovery},
+  journal = {Environmental Modelling \& Software},
+  volume  = {209},
+  pages   = {107283},
+  year    = {2027},
+  issn    = {1364-8152},
+  doi     = {10.1016/j.envsoft.2026.107283},
+  url     = {https://www.sciencedirect.com/science/article/pii/S1364815226004305}
 }
 ```
 
