@@ -186,7 +186,13 @@ All experiment scripts, configurations, and reproduction instructions are in
 
 ## Citation
 
-```
+If you use AutoCause in your research, please cite:
+
+Ruiz, M., Arana-Catania, M., Ardila, D. R., & Ventura, R. (2027). AutoCause: A Python framework that automates expert decisions in environmental time series causal discovery. *Environmental Modelling & Software*, *209*, 107283. https://doi.org/10.1016/j.envsoft.2026.107283
+
+BibTeX:
+
+```bibtex
 @article{ruiz2027autocause,
   title={AutoCause: A Python framework that automates expert decisions in environmental time series causal discovery},
   author={Ruiz, Marco and Arana-Catania, Miguel and Ardila, David R and Ventura, Rodrigo},
@@ -198,9 +204,8 @@ All experiment scripts, configurations, and reproduction instructions are in
   doi={10.1016/j.envsoft.2026.107283},
   url={https://www.sciencedirect.com/science/article/pii/S1364815226004305}
 }
-# APA:
-Ruiz, M., Arana-Catania, M., Ardila, D. R., & Ventura, R. (2027). AutoCause: A Python framework that automates expert decisions in environmental time series causal discovery. Environmental Modelling & Software, 209, 107283. https://doi.org/10.1016/j.envsoft.2026.107283
 ```
+
 ## License
 
 AGPL-3.0-or-later. Depends on Tigramite (GPL-3.0-or-later), which remains under its original license.
